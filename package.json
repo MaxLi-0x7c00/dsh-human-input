@@ -1,0 +1,60 @@
+{
+  "name": "@ilyai08/dsh-human-input",
+  "version": "1.0.0",
+  "description": "统计本会话与全部会话中人工输入的字数和消息条数，提供本会话明细弹层和按日、按小时的全部会话输入概览。",
+  "license": "MIT",
+  "author": "MaxLi-0x7c00",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "icon": "./icon.svg",
+  "files": [
+    "index.js",
+    "client.js",
+    "count.js",
+    "overview.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "usage",
+    "statistics",
+    "input"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaxLi-0x7c00/dsh-human-input.git"
+  },
+  "homepage": "https://github.com/MaxLi-0x7c00/dsh-human-input#readme",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

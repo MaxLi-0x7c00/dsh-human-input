@@ -1,0 +1,4 @@
+- insert:
+    - id: human-input
+      name: '@ilyai08/dsh-human-input'
+      config: {}

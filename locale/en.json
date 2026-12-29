@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "My Input",
+    "description": "Shows how many characters you have typed in this session below the composer, with per-session details on click. The My Input page summarizes all sessions: input volume, characters typed per day and by hour, and the sessions with the most input."
+  }
+}
