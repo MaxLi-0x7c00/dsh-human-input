@@ -86,7 +86,7 @@ description:
 
 市场优先使用 npm 包，其次作者 Release tarball，最后才拉 GitHub 源码。要发 npm：
 
-1. 把包名从 `@local/dsh-human-input` 改成你拥有的发布名（如 `dsh-human-input` 或 `@<你的 npm 用户名>/dsh-human-input`），并同步修改 `cordis.patch.yml` 中的 `name`（以及本地已安装的旧包名，需要先移除旧包再安装新包）。
+1. 包名涉及四处的同步修改：`package.json` 的 `name`、`cordis.patch.yml` 的行 `name`、`client.js` 顶部的模块注册 `id` 与 `PACKAGE` 常量；改名后本地已安装的旧包需要先移除再安装。
 2. 在 `package.json` 补 `license`、`repository`；`files` 已列好需要发布的内容。
 3. 执行 `npm publish --access public`（带 scope 时必须 `--access public`）。
 4. 发布前运行 `npm test`（即 `node --test test/`）确认通过。

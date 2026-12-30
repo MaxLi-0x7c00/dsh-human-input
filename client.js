@@ -1,19 +1,19 @@
 /**
- * Client half of @local/dsh-human-input.
+ * Client half of @ilyai08/dsh-human-input.
  *
  * Everything here is plain browser JavaScript: the whole UI is built with
  * React.createElement, styles are inline and read the host's theme tokens,
  * and the only modules requested are the baseline React packages.
  */
 window.__ModuleLoader__.load({
-  id: '@local/dsh-human-input',
+  id: '@ilyai08/dsh-human-input',
   factory(require) {
     const React = require('react')
     const { createPortal } = require('react-dom')
 
     const NS = 'human-input'
     const ROW_ID = 'human-input'
-    const PACKAGE = '@local/dsh-human-input'
+    const PACKAGE = '@ilyai08/dsh-human-input'
 
     /* DICT_BEGIN */
     const DICT = {
